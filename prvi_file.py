@@ -3,3 +3,8 @@
 #neki kod
 
 print("Git code")
+
+
+#nova izmjena
+
+print("branch and merge")
